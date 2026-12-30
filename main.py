@@ -63,8 +63,8 @@ async def main():
         await bot.load_extension("build.member")
         await bot.load_extension("build.rank")
         await bot.load_extension("build.admin")
-        await bot.load_extension("build.seal")
-        await bot.load_extension("build.kiki")
+        await bot.load_extension("build.sealoff")
+        await bot.load_extension("build.kikioff")
         await bot.start(BOT_TOKEN)
 
 if __name__ == "__main__":
